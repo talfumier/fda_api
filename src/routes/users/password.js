@@ -65,7 +65,7 @@ router.post(
       req.headers["x-app-origin"] === "test" ? "Test - " : ""
     }FestivalDesArts : ${title.toLowerCase()} ?`;
     const front_url = getMasterUrl(req.headers["x-app-origin"]);
-    const link = `${front_url}/public/resetpassword?id=${data.userId}&random=${resetToken}`;
+    const link = `${front_url}/resetpassword?id=${data.userId}&random=${resetToken}`;
     let html = await htmlTranslate(
       `<div>
         <span>
